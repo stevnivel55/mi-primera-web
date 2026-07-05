@@ -1,0 +1,38 @@
+body {
+    background-color: lch(100% 0.01 296.81);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+p {
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+.buscador{
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
